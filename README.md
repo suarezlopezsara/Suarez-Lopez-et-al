@@ -1,5 +1,6 @@
 # Suarez-Lopez-et-al
-This repository contains the FIji Macros used for image analysis in the paper "Loss of RIN1 decouples dendritic spine structure from synaptic strength and impairs hippocampal long-term depression".
+This repository contains the FIji Macros and the Python-based SpinePSD analysis used for image analysis in the paper "Loss of RIN1 decouples dendritic spine structure from synaptic strength and impairs hippocampal long-term depression".
+
 
 Requirements:
 -  Fiji (ImageJ) (v. 1.54f; Java 1.8.0_322 (64-bit) - https://imagej.net/software/fiji/
@@ -49,6 +50,15 @@ Uses the segmented image from the previous macro to calculate spine density. Cre
 - Input: segmented images from Spines_stage1-2D.ijm
 - Output: a composite image with the skelleton and the dendrites. A table with the calculated spine density for each dendrite.
 
+  
+## PSD/spine MFI ratio analysis (SpinePSD)
+
+The MFI PSD / MFI whole spine ratio analysis was developed by Prabin Bawali (University of Stuttgart) and is included in the [`spinepsd_analysis/`](spinepsd_analysis/) folder. It is a Python tool, independent of the Fiji macros above, and has its own README (installation and usage instructions), license and citation file. Please refer to them for details.
+
+Requirements: Python (see [`requirements.txt`](spinepsd_analysis/requirements.txt)).
+
+* Input: ...
+* Output: ...
 
 
 
