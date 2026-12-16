@@ -1,0 +1,19 @@
+# SpinePSD, tested with Python 3.13 on macOS (Apple silicon) and Windows 11 (64-bit Intel)
+numpy==2.4.6
+scipy==1.18.0
+scikit-image==0.26.0
+pandas==3.0.3
+matplotlib==3.11.0
+tifffile==2026.6.1
+skan==0.13.1
+statsmodels==0.14.6
+openpyxl==3.1.5
+pillow==12.2.0
+roifile==2026.2.10
+aicspylibczi==3.3.1
+czifile==2026.6.12
+readlif==0.6.6
+nd2==0.12.0
+napari==0.7.1
+PyQt6==6.11.0
+QtPy==2.4.3

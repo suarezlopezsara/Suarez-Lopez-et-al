@@ -1,0 +1,106 @@
+{
+ "_note": "Settings used for the paper (SpinePSD config v1.2). Copy these blocks into a config made with 'pipeline.py scan'. Hand corrections live per stack in curation_outlines.json.",
+ "roles": {
+  "fill": {
+   "match": [
+    "EGFP"
+   ],
+   "name": "RIN1-GFP"
+  },
+  "psd": {
+   "match": [
+    "DAPI",
+    "AF633",
+    "AF635",
+    "AF6472",
+    "AF647"
+   ],
+   "name": "Shank2"
+  },
+  "measure": [
+   {
+    "match": [
+     "EGFP"
+    ],
+    "name": "RIN1-GFP"
+   }
+  ]
+ },
+ "control": "WT",
+ "condition_strip": "^RIN1\\s*",
+ "neuron_regex": "(Neuron\\d+)",
+ "min_psds": 2,
+ "skip_raw_airyscan": true,
+ "spine": {
+  "local_rel": 0.4,
+  "min_height_um": 0.3,
+  "max_along_um": 2.5,
+  "shell_um": 3.5,
+  "min_spine_um3": 0.01,
+  "trim_rel": 0.5,
+  "shaft_reclaim_rel": 1.5,
+  "resplit_h": 0.1,
+  "max_spine_um3": 1.0,
+  "trim_band_um": 0.12,
+  "reclaim_outer": 0.5,
+  "axis_mode": "straightest",
+  "axis_snap_um": 1.0,
+  "mushroom_um": 0.6,
+  "sigma_px": 1.0,
+  "bg_radius_um": 1.5,
+  "k_low": 4.0,
+  "low_rel": 0.08,
+  "high_scale": 1.0,
+  "min_obj_um3": 0.02,
+  "axis_open_um": 0.35,
+  "prune_um": 3.0,
+  "axis_max_turn": 50.0,
+  "axis_dir_um": 2.0,
+  "centreline_sigma_um": 1.0,
+  "radius_window_um": 2.0,
+  "shaft_pct": 25.0,
+  "shaft_cap": 1.25,
+  "shaft_margin_px": 1.0,
+  "core_height_um": 0.15,
+  "footprint_px": 2.0,
+  "crescent_ratio": 0.4,
+  "max_crescent_um": 0.6,
+  "detached_gap_um": 1.0,
+  "detached_max_um": 1.5,
+  "split_h": 0.2,
+  "min_neck_um": 0.15,
+  "min_ratio": 1.2,
+  "stubby_lw": 1.0,
+  "filopodium_um": 2.0
+ },
+ "psd": {
+  "psd_tophat_um": 0.6,
+  "psd_low_rel": 0.5,
+  "psd_trim_rel": 0.5,
+  "min_psd_um3": 0.005,
+  "min_overlap": 0.25,
+  "shift": "0,0,0",
+  "psd_sigma_px": 1.0,
+  "psd_high_scale": 1.0,
+  "split_h": 0.2,
+  "split_ref": "otsu",
+  "bg_gap_um": 1.0,
+  "local_um": 1.5,
+  "sphere_um": 0.25,
+  "n_random": 0,
+  "seed": 0
+ },
+ "count": {
+  "edge_um": 0.0,
+  "stability": false,
+  "stable_frac": 0.75,
+  "perturb_floor": 0.05,
+  "perturb_axis_um": 0.1,
+  "one_psd_per_spine": true
+ },
+ "curation": {
+  "narrow_shaft": "base_empty",
+  "shaft_rel": 0.15,
+  "min_add_um3": 0.005
+ }
+}

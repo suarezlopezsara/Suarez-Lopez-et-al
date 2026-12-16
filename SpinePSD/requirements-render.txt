@@ -1,0 +1,7 @@
+# Optional: 3D renders and movies. Install in the same environment, or in a separate one and set "render_python" in the config. Needs ffmpeg on the PATH.
+numpy==2.4.6
+pyvista==0.49.0
+vtk==9.7.1
+pillow==12.2.0
+tifffile==2026.6.1
+pandas==3.0.3

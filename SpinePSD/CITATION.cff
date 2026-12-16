@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use SpinePSD, please cite the article below and the version of the software you used."
+title: "SpinePSD: 3D analysis of dendritic spines and postsynaptic densities"
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+authors:
+  - family-names: "Bawali"
+    given-names: "Prabin"
+    affiliation: "Institute of Cell Biology and Immunology, University of Stuttgart, Stuttgart, Germany"
+keywords:
+  - dendritic spines
+  - postsynaptic density
+  - 3D image analysis
+  - confocal microscopy
+  - napari
+preferred-citation:
+  type: article
+  title: "Loss of RIN1 decouples dendritic spine structure from synaptic strength and impairs hippocampal long-term depression"
+  authors:
+    - family-names: "Suárez-López"
+      given-names: "Sara"
+    - family-names: "Del Olmo-Cabrera"
+      given-names: "Sergio"
+    - family-names: "Fagotto-Kaufmann"
+      given-names: "Marie"
+    - family-names: "Fazekas"
+      given-names: "Csilla Lea"
+    - family-names: "Busch"
+      given-names: "Svenja"
+    - family-names: "Schlett"
+      given-names: "Katalin"
+    - family-names: "Ehrlich"
+      given-names: "Ingrid"
+      orcid: "https://orcid.org/0000-0001-9078-2429"
+    - family-names: "Hausser"
+      given-names: "Angelika"
+      orcid: "https://orcid.org/0000-0002-4102-9286"
+  doi: "10.21203/rs.3.rs-10675721/v1"
+  journal: "Research Square (preprint)"
+  year: 2026
