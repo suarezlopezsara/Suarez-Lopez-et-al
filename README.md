@@ -54,7 +54,7 @@ Uses the segmented image from the previous macro to calculate spine density. Cre
 
 ## Spine head to PSD scaling analysis
 
-R1.2_R3.2_Fig2_Fig4_coupling.
+R1.2_spine_PSD_loglog.py.
 
 Python code that fits the spine head to PSD scaling models, computes the scaling exponents reported in the paper and generates the panels for Figures 2F, 2G, 4F and 4G. Parts of the code were written with the help of an AI coding assistant (Claude, Anthropic). The analyses were specified, verified and are the responsibility of the authors.
 
