@@ -53,12 +53,8 @@ Uses the segmented image from the previous macro to calculate spine density. Cre
   
 ## PSD/spine MFI ratio analysis (SpinePSD)
 
-The MFI PSD / MFI whole spine ratio analysis was developed by Prabin Bawali (University of Stuttgart) and is included in the [`spinepsd_analysis/`](spinepsd_analysis/) folder. It is a Python tool, independent of the Fiji macros above, and has its own README (installation and usage instructions), license and citation file. Please refer to them for details.
+The MFI PSD / MFI whole spine ratio analysis was developed by Prabin Bawali (University of Stuttgart) and is included in the [`SpinePSD/`](SpinePSD/) folder. It is a Python tool, independent of the Fiji macros above, and has its own README (installation and usage instructions), license and citation file. Please refer to them for details.
 
-Requirements: Python (see [`requirements.txt`](spinepsd_analysis/requirements.txt)).
-
-* Input: ...
-* Output: ...
 
 
 
