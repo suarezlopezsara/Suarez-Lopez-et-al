@@ -4,8 +4,8 @@ This repository contains the FIji Macros and the Python tools and scripts used f
 
 Requirements:
 -  Fiji (ImageJ) (v. 1.54f; Java 1.8.0_322 (64-bit) - https://imagej.net/software/fiji/
--  Ilastik (pixel classitfication/auto-context) - https://www.ilastik.org/
--  Python
+-  Ilastik v. 1.4.1 (pixel classitfication/auto-context) - https://www.ilastik.org/
+-  Python v. 3.13
   
 
 ## Included Macros
